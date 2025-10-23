@@ -1,0 +1,34 @@
+/* font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+@import "tailwindcss";
+@plugin "daisyui";
+/* Define your custom theme */
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: #403f3f; /* dark 2 */
+  --color-secondary: #d72050;
+  --color-info: #706f6f; /* dark 3 */
+  --color-accent: #9f9f9f; /* dark 4 */
+  /* --color-base-100: #706F6F; */
+  --color-base-200: #e7e7e7; /* dark 6 */
+  --color-base-300: #f3f3f3; /* dark 7 */
+}
+
+body{
+  max-width: 1600px;
+  margin-inline: auto;
+}
+
+.category-nav a.active{
+  background: var(--color-base-200);
+  color: var(--color-primary);
+}
+
+.my-input{
+  @apply bg-base-300 focus:outline-none rounded-md p-4 placeholder:text-accent
+}
